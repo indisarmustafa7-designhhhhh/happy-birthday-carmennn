@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Carmen 💖</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Comic Sans MS", cursive;
+      color: #006400;
+      overflow: hidden; /* prevents scrolling */
+    }
+
+    .page {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      transition: opacity 0.5s;
+      opacity: 0;
+      pointer-events: none;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .page.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .container {
+      border-radius: 15px;
+      padding: 25px;
+      max-width: 500px;
+      text-align: center;
+    }
+
+    /* Page 1 - transparent container */
+   #page1 { 
+  background: url('https://i.postimg.cc/mgsB8cT3/4a57bda8feb57f48647205bf5a719bbd.jpg') center/100% auto no-repeat; 
+}
+
+    #page1 .container {
+      background: transparent; /* fully see-through */
+    }
+
+    /* Other pages container */
+    #page2 .container,
+    #page3 .container,
+    #page4 .container {
+      background: rgba(255, 255, 255, 0.85);
+    }
+
+    h1 {
+      font-size: 28px;
+      color: #8B0000;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background: #8B0000;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #B22222;
+    }
+
+    img {
+      max-width: 200px;
+      border-radius: 10px;
+    }
+
+    /* Page-specific backgrounds */
+    #page3 { 
+      background: url('https://i.postimg.cc/xjb4LgJ4/c36351626a1432a024a06e54c6e5820f.jpg') center/cover no-repeat; 
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="page active" id="page1">
+    <div class="container">
+
+      <h1>Happy Birthday Pretty! 
+      </h1>  <h1> (づ๑•ᴗ•๑)づ♡
+      </h1>
+      <p> Click on start to see something fun !</p>
+      <button class="btn" onclick="nextPage(2)"> Start ˚.🎀༘⋆</button>
+    </div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+    <div class="container">
+      <img src="https://i.postimg.cc/h4VGSByn/e3c554be6242e790ce297f4ca012e77c.jpg" alt="cute envelope">
+      <h1>Wanna see what is inside there (๑ᵔ⤙ᵔ๑)</h1>
+      <button class="btn" onclick="nextPage(3)">Yes, show me!💌</button>
+      <button class="btn" onclick="nextPage(4)">No, dont want to (≖_≖ )</button>
+    </div>
+  </div>
+
+  <!-- PAGE 3 - Letter -->
+  <div class="page" id="page3">
+    <div class="container" style="background: rgba(255,255,255,0.7); padding: 15px; max-width: 450px; max-height: 80vh; overflow-y: auto;">
+      <h1 style="font-size: 24px; color:#8B0000;">To you <3</h1>
+      <p style="font-size: 16px; line-height:1.5;">
+        Lieve Carmen,<br><br>
+        Happy birthdayyy!! 🎂✨ Niet te geloven… je bent gewoon 18 jaar geworden!! Hoe snel is dit gegaan?! 
+        Ik herinner me nog zo goed de eerste keer dat ik je leerde kennen en eerlijk gezegd dacht ik toen nog: 
+        “wrm heb jij zo lang??” 😂 Zeker niet dat jij zo’n belangrijk persoon in mijn leven zou worden.<br><br>
+        En kijk ons nu 🥹💞 Ik kan echt niet genoeg zeggen hoe blij ik ben dat jij in mijn leven bent 
+        (en hopelijk blijft, anders kom ik je letterlijk halen, watch your windows).<br><br>
+        Wat ik ook nooit ga snappen is hoe iemand zó snel kan vallen of haar evenwicht kan verliezen 🤦‍♀️😭 
+        Jij bent gewoon een wandelende Bambi on ice. Elke keer dat je bijna omkiepert, kan ik mezelf niet inhouden om te lachen 
+        maar dit maakt jouw juist jouw <3 <br><br>
+        En natuurlijk kan ik je niet vergeten te roasten voor je dirty jokes 24/7 🙄😂 Soms denk ik echt: “waarom ben jij zo? Hoe ren je niet uit of ideas?” 
+        maar stiekem maakt dat je ook 10x grappiger. Het leven zou echt saaier zijn zonder al die rare opmerkingen van jou.<br><br>
+        Dus cheers to you turning 18 🥂🎉 officieel volwassen, maar stiekem nog steeds het chaotische kind 
+        dat struikelt over haar eigen voeten (en somehow manages to make a lauwe grap everytime). En eerlijk? Ik zou je niet anders willen hebben <3 <br><br>
+        Ik hou van je, gefeliciteerd bby!! 💖<br><br>
+        Kusjes,<br><br>
+        Yours truly ୨ৎ
+      </p>
+    </div>
+  </div>
+
+  <!-- PAGE 4 - Mad Cat -->
+  <div class="page" id="page4">
+    <div class="container">
+      <img src="https://i.postimg.cc/W4Dt4Vk5/b807bb475cca30492f6a2d0b91e35daa.jpg" alt="mad cat cute">
+      <h1>Hey! Click back! </h1>
+      <button class="btn" onclick="nextPage(2)"> Hmph u better (╥‸╥)</button>
+    </div>
+  </div>
+
+  <script>
+    function nextPage(page) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page' + page).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
